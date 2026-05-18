@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "name": "Cadence",
+    "slug": "cadence-studio",
+    "tagline": "Train to a rhythm.",
+    "generated_at": "2026-05-18",
+    "generator": "brand-generator v1",
+    "source": "interview"
+  },
+  "essence": {
+    "one_line": "Cadence is a boutique strength and conditioning studio for people who want structured, music-driven training without the noise of a commercial gym.",
+    "emotional_keywords": ["energetic", "disciplined", "warm", "modern", "grounded", "precise"],
+    "personality_axes": {
+      "warm_cool": 0.2,
+      "classic_modern": 0.7,
+      "playful_serious": 0.3,
+      "minimal_expressive": -0.2,
+      "accessible_premium": 0.4
+    },
+    "brands_admired": [
+      { "name": "Nike", "what_they_like": "The confident athletic type and the sense of motion in everything they make." },
+      { "name": "Aesop", "what_they_like": "The calm, restrained, premium feel that would suit our recovery and mobility side." }
+    ],
+    "audience": "Busy professionals roughly 28 to 45 who want measurable results and structure, and who actively dislike chaotic, mirror-heavy commercial gyms."
+  },
+  "voice": {
+    "tone": ["direct", "encouraging", "precise", "warm"],
+    "do": [
+      "Lead with the outcome and the plan to get there.",
+      "Be specific with numbers, sets, and timeframes.",
+      "Sound like a coach who has your back, not a hype account.",
+      "Keep sentences short and active."
+    ],
+    "dont": [
+      "Use hype words like crush, beast mode, or grind.",
+      "Shame the reader or use fear to motivate.",
+      "Pad with filler or motivational cliche.",
+      "Use em-dashes or en-dashes anywhere."
+    ],
+    "sample_phrases": [
+      "Eight weeks. A clear plan. Strength you can measure.",
+      "Show up. We handle the programming.",
+      "Strong is a skill. We coach it.",
+      "Train with intent, recover with patience."
+    ]
+  },
+  "color": {
+    "palette": [
+      { "name": "Ink", "role": "bg-dark", "hex": "#14110F", "usage": "Cover and dark sections, primary heading color on light." },
+      { "name": "Bone", "role": "bg-light", "hex": "#F5F1EA", "usage": "Default page background." },
+      { "name": "Chalk", "role": "bg-light", "hex": "#FFFFFF", "usage": "Cards and alternate panels for separation." },
+      { "name": "Ember", "role": "accent", "hex": "#D9482B", "usage": "Accent only: rules, calls to action, key numbers. Never body text." },
+      { "name": "Bone Light", "role": "text-on-dark", "hex": "#F5F1EA", "usage": "Text on Ink." },
+      { "name": "Slate", "role": "neutral", "hex": "#5B5F63", "usage": "Muted and secondary text on light." },
+      { "name": "Mist", "role": "neutral", "hex": "#DAD7CF", "usage": "Borders and hairlines." }
+    ],
+    "contrast_notes": "Ink on Bone and Ink on Chalk are safe for body text. Bone Light on Ink is safe. Ember is accent only; it does not pass for body text on Bone, so use Ink for text and Ember for emphasis and rules."
+  },
+  "typography": {
+    "heading": {
+      "family": "Archivo",
+      "source": "google",
+      "weights": [600, 700, 800],
+      "fallback": "Archivo, 'Arial Narrow', Helvetica, sans-serif",
+      "why": "An athletic display grotesque with a confident, slightly condensed presence. The obtainable analog to the Trade Gothic energy the owner liked in Nike."
+    },
+    "body": {
+      "family": "Inter",
+      "source": "google",
+      "weights": [400, 500, 600],
+      "fallback": "Inter, system-ui, 'Segoe UI', Roboto, sans-serif",
+      "why": "A neutral humanist sans that stays quiet under the loud headings and reads well at small sizes for schedules and plans."
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "source": "google",
+      "weights": [400],
+      "fallback": "'JetBrains Mono', 'SFMono-Regular', Consolas, monospace",
+      "why": "Used sparingly for metadata and numbers so timings and loads feel measured and exact."
+    }
+  },
+  "imagery": {
+    "direction": "Low-light studio, warm tungsten mixed with one cool window source. Bodies in controlled motion, chalk dust in the air, matte equipment. The feeling is focused effort, not spectacle. Texture and atmosphere over gloss.",
+    "do": [
+      "Keep light directional and a little moody.",
+      "Show motion through slight blur, not frozen poses.",
+      "Favour real materials: rubber, steel, chalk, worn wood."
+    ],
+    "dont": [
+      "No faces used as a logo and no on-image text.",
+      "No bright commercial-gym lighting or stock smiles.",
+      "No neon or high-saturation color casts."
+    ],
+    "keywords": ["low light", "tungsten warmth", "chalk dust", "motion blur", "matte steel", "focused effort", "grain", "negative space", "studio quiet"],
+    "aspect_prefs": {
+      "mood": "16:9",
+      "hero-bg": "16:9",
+      "texture": "1:1",
+      "lifestyle": "4:5",
+      "pattern": "1:1",
+      "icon-style": "1:1"
+    }
+  },
+  "assets": [],
+  "ai_usage": {
+    "summary": "Cadence is a focused, modern boutique strength studio. Visuals are warm-neutral with one ember accent, type is a bold Archivo heading over quiet Inter body, the voice is a precise, encouraging coach. Use the exact hex values below and never add color or hype.",
+    "rules": [
+      "Backgrounds: Bone #F5F1EA or Chalk #FFFFFF on light, Ink #14110F on dark.",
+      "Text: Ink #14110F on light, Bone Light #F5F1EA on Ink.",
+      "Ember #D9482B is accent only: rules, key numbers, calls to action. Never body text.",
+      "Headings in Archivo (600 to 800). Body in Inter. Mono JetBrains Mono for numbers only.",
+      "No em-dashes or en-dashes anywhere. Plain hyphens only."
+    ],
+    "when_designing": [
+      "Lead layouts with a strong Archivo heading and generous space.",
+      "Use Ember for one emphasis per view, not as a fill.",
+      "Keep imagery low-light and in motion per the imagery direction.",
+      "Write in the coach voice: outcome first, specific, no hype."
+    ],
+    "never": [
+      "Introduce a second accent color or a gradient.",
+      "Use hype language or fear-based motivation.",
+      "Render the wordmark or logo with an image model.",
+      "Center long body text."
+    ],
+    "example_request": "Asked for an Instagram post announcing an eight-week strength block: Archivo headline on Ink, one Ember rule under it, Inter detail line, a low-light motion photo, copy in the format 'Eight weeks. A clear plan. Strength you can measure.'"
+  },
+  "provenance": {
+    "ingestion": "interview",
+    "extracted": [],
+    "decided": [
+      "All color, type, voice, and imagery decided in the interview.",
+      "Heading font derived from the admired brand Nike via the analog method, not copied."
+    ],
+    "confidence": {
+      "color": "high",
+      "typography": "high",
+      "voice": "high",
+      "imagery": "high"
+    },
+    "notes": "Fictional demo brand used as the committed example. assets is empty because imagery is generated when the tool is run with a KIE key; image-prompts.md holds the ready prompts."
+  }
+}

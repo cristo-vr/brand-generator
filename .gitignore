@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated brand packs (your runs stay local; the example under examples/ is committed)
+brand-packs/*
+!brand-packs/.gitkeep
+
+# Local content prep, not shipped
+RECORDING-SKELETON.md
+
+# OS cruft
+.DS_Store
+Thumbs.db

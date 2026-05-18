@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadence brand pack</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #F5F1EA;
+    --bg-alt: #FFFFFF;
+    --bg-dark: #14110F;
+    --text: #14110F;
+    --text-on-dark: #F5F1EA;
+    --heading: #14110F;
+    --accent: #D9482B;
+    --muted: #5B5F63;
+    --border: #DAD7CF;
+    --font-heading: 'Archivo', 'Arial Narrow', Helvetica, sans-serif;
+    --font-body: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+    --maxw: 920px;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+  section { padding: 72px 0; border-bottom: 1px solid var(--border); }
+  h1, h2, h3 { font-family: var(--font-heading); color: var(--heading); line-height: 1.15; }
+  h1 { font-size: clamp(40px, 8vw, 76px); margin: 0 0 12px; }
+  h2 { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 28px; }
+  h3 { font-size: 22px; margin: 0 0 8px; }
+  p { margin: 0 0 16px; }
+  .lead { font-size: 22px; max-width: 60ch; }
+  .kw { display: inline-block; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase;
+        border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; margin: 0 8px 8px 0; }
+
+  .cover { background: var(--bg-dark); color: var(--text-on-dark); border-bottom: none; }
+  .cover h1 { color: var(--text-on-dark); }
+  .cover .tagline { font-size: 20px; color: var(--accent); margin-top: 4px; }
+  .cover .meta { margin-top: 36px; font-family: var(--font-mono); font-size: 13px; color: var(--text-on-dark); opacity: 0.7; }
+
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+  .swatch { border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .swatch .chip { height: 96px; }
+  .swatch .info { padding: 12px 14px; font-size: 14px; }
+  .swatch .hex { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+  .swatch .role { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+
+  .specimen { margin-bottom: 36px; }
+  .specimen .label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 6px; }
+  .specimen .big { font-family: var(--font-heading); font-size: 44px; line-height: 1.1; }
+  .specimen .body-sample { font-family: var(--font-body); font-size: 17px; max-width: 62ch; }
+  .specimen .why { color: var(--muted); font-size: 15px; }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .cols ul { margin: 0; padding-left: 18px; }
+  .quotes blockquote { font-family: var(--font-heading); font-size: 22px; margin: 0 0 14px; padding-left: 18px; border-left: 3px solid var(--accent); }
+
+  .ai { background: var(--bg-alt); border-radius: 12px; padding: 28px; }
+  .ai h3 { margin-top: 22px; }
+  .ai ul { margin: 0; padding-left: 18px; }
+  .ai code { font-family: var(--font-mono); font-size: 14px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  td.prompt { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
+  .note { color: var(--muted); font-size: 14px; }
+
+  footer { padding: 40px 0; color: var(--muted); font-size: 13px; }
+
+  @media (max-width: 680px) { .cols { grid-template-columns: 1fr; } }
+  @media print {
+    body { font-size: 12pt; }
+    section { padding: 28px 0; page-break-inside: avoid; }
+    .cover { background: var(--bg-dark) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .chip { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="wrap">
+    <h1>Cadence</h1>
+    <div class="tagline">Train to a rhythm.</div>
+    <p class="lead" style="color:var(--text-on-dark); margin-top:28px;">Cadence is a boutique strength and conditioning studio for people who want structured, music-driven training without the noise of a commercial gym.</p>
+    <div class="meta">brand pack generated 2026-05-18 - brand-generator v1 - source: interview</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Essence</h2>
+    <p class="lead">Cadence is a boutique strength and conditioning studio for people who want structured, music-driven training without the noise of a commercial gym.</p>
+    <p style="color:var(--muted); max-width:60ch;">Who it is for: Busy professionals roughly 28 to 45 who want measurable results and structure, and who actively dislike chaotic, mirror-heavy commercial gyms.</p>
+    <div style="margin-top:20px;">
+      <span class="kw">energetic</span>
+      <span class="kw">disciplined</span>
+      <span class="kw">warm</span>
+      <span class="kw">modern</span>
+      <span class="kw">grounded</span>
+      <span class="kw">precise</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Color</h2>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:#14110F;"></div><div class="info"><div>Ink</div><div class="hex">#14110F</div><div class="role">bg-dark</div><div style="color:var(--muted); margin-top:6px;">Cover and dark sections, primary heading color on light.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#F5F1EA;"></div><div class="info"><div>Bone</div><div class="hex">#F5F1EA</div><div class="role">bg-light</div><div style="color:var(--muted); margin-top:6px;">Default page background.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#FFFFFF;"></div><div class="info"><div>Chalk</div><div class="hex">#FFFFFF</div><div class="role">bg-light</div><div style="color:var(--muted); margin-top:6px;">Cards and alternate panels for separation.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#D9482B;"></div><div class="info"><div>Ember</div><div class="hex">#D9482B</div><div class="role">accent</div><div style="color:var(--muted); margin-top:6px;">Accent only: rules, calls to action, key numbers. Never body text.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#F5F1EA;"></div><div class="info"><div>Bone Light</div><div class="hex">#F5F1EA</div><div class="role">text-on-dark</div><div style="color:var(--muted); margin-top:6px;">Text on Ink.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#5B5F63;"></div><div class="info"><div>Slate</div><div class="hex">#5B5F63</div><div class="role">neutral</div><div style="color:var(--muted); margin-top:6px;">Muted and secondary text on light.</div></div></div>
+      <div class="swatch"><div class="chip" style="background:#DAD7CF;"></div><div class="info"><div>Mist</div><div class="hex">#DAD7CF</div><div class="role">neutral</div><div style="color:var(--muted); margin-top:6px;">Borders and hairlines.</div></div></div>
+    </div>
+    <p style="color:var(--muted); margin-top:20px;">Ink on Bone and Ink on Chalk are safe for body text. Bone Light on Ink is safe. Ember is accent only; it does not pass for body text on Bone, so use Ink for text and Ember for emphasis and rules.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Typography</h2>
+
+    <div class="specimen">
+      <div class="label">Heading - Archivo (google)</div>
+      <div class="big">Cadence</div>
+      <p class="why">An athletic display grotesque with a confident, slightly condensed presence. The obtainable analog to the Trade Gothic energy the owner liked in Nike.</p>
+    </div>
+
+    <div class="specimen">
+      <div class="label">Body - Inter (google)</div>
+      <p class="body-sample">The quick brown fox jumps over the lazy dog. 1234567890. This is how the brand reads in running text, at a comfortable size and measure.</p>
+      <p class="why">A neutral humanist sans that stays quiet under the loud headings and reads well at small sizes for schedules and plans.</p>
+    </div>
+
+    <div class="specimen">
+      <div class="label">Mono - JetBrains Mono (google)</div>
+      <p class="body-sample" style="font-family:var(--font-mono);">brand.json - the machine readable source of truth</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Voice</h2>
+    <p class="lead" style="max-width:none;">Tone: direct, encouraging, precise, warm</p>
+    <div class="cols" style="margin-top:24px;">
+      <div>
+        <h3>Do</h3>
+        <ul>
+          <li>Lead with the outcome and the plan to get there.</li>
+          <li>Be specific with numbers, sets, and timeframes.</li>
+          <li>Sound like a coach who has your back, not a hype account.</li>
+          <li>Keep sentences short and active.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Do not</h3>
+        <ul>
+          <li>Use hype words like crush, beast mode, or grind.</li>
+          <li>Shame the reader or use fear to motivate.</li>
+          <li>Pad with filler or motivational cliche.</li>
+          <li>Use em-dashes or en-dashes anywhere.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="quotes" style="margin-top:28px;">
+      <blockquote>Eight weeks. A clear plan. Strength you can measure.</blockquote>
+      <blockquote>Show up. We handle the programming.</blockquote>
+      <blockquote>Strong is a skill. We coach it.</blockquote>
+      <blockquote>Train with intent, recover with patience.</blockquote>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Imagery</h2>
+    <p style="color:var(--muted); max-width:62ch;">Low-light studio, warm tungsten mixed with one cool window source. Bodies in controlled motion, chalk dust in the air, matte equipment. The feeling is focused effort, not spectacle. Texture and atmosphere over gloss.</p>
+    <p class="note" style="margin-top:16px;">This example ships without generated images so it works with no key. The fifteen ready prompts are in <code>image-prompts.md</code> and listed below. Run <code>/brand-generator</code> with a KIE key and these become an <code>assets/</code> gallery here.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How any AI should use this pack</h2>
+    <div class="ai">
+      <p>Cadence is a focused, modern boutique strength studio. Visuals are warm-neutral with one ember accent, type is a bold Archivo heading over quiet Inter body, the voice is a precise, encouraging coach. Use the exact hex values below and never add color or hype.</p>
+      <h3>Hard rules</h3>
+      <ul>
+        <li>Backgrounds: Bone #F5F1EA or Chalk #FFFFFF on light, Ink #14110F on dark.</li>
+        <li>Text: Ink #14110F on light, Bone Light #F5F1EA on Ink.</li>
+        <li>Ember #D9482B is accent only: rules, key numbers, calls to action. Never body text.</li>
+        <li>Headings in Archivo (600 to 800). Body in Inter. Mono JetBrains Mono for numbers only.</li>
+        <li>No em-dashes or en-dashes anywhere. Plain hyphens only.</li>
+      </ul>
+      <h3>When designing</h3>
+      <ul>
+        <li>Lead layouts with a strong Archivo heading and generous space.</li>
+        <li>Use Ember for one emphasis per view, not as a fill.</li>
+        <li>Keep imagery low-light and in motion per the imagery direction.</li>
+        <li>Write in the coach voice: outcome first, specific, no hype.</li>
+      </ul>
+      <h3>Never</h3>
+      <ul>
+        <li>Introduce a second accent color or a gradient.</li>
+        <li>Use hype language or fear-based motivation.</li>
+        <li>Render the wordmark or logo with an image model.</li>
+        <li>Center long body text.</li>
+      </ul>
+      <h3>Example</h3>
+      <p>Asked for an Instagram post announcing an eight-week strength block: Archivo headline on Ink, one Ember rule under it, Inter detail line, a low-light motion photo, copy in the format "Eight weeks. A clear plan. Strength you can measure."</p>
+      <p style="color:var(--muted); font-size:14px;">The machine-readable version of all of this is in <code>brand.json</code> next to this file. Hand an AI that file, or this folder, and say "use this brand."</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Image prompts</h2>
+    <p class="note">Allocation for an example budget of about 3 USD, fifteen images at 2K. Every prompt forbids text, wordmarks, and logos.</p>
+    <table>
+      <thead><tr><th>Planned file</th><th>Type</th><th>Aspect</th><th>Prompt</th></tr></thead>
+      <tbody>
+        <tr><td>assets/mood-01.png</td><td>mood</td><td>16:9</td><td class="prompt">Low-light strength studio interior, warm tungsten light meeting one cool window source, chalk dust suspended in the air, matte steel and worn wood, focused effort and quiet, deep ink black and bone off white with a single restrained ember red accent, fine film grain, no people facing camera, no text, no logos.</td></tr>
+        <tr><td>assets/mood-02.png</td><td>mood</td><td>16:9</td><td class="prompt">A single athlete mid motion captured with soft directional blur in a dim studio, tungsten warmth, chalk haze, matte black equipment, ink and bone palette with one small ember accent, cinematic and grounded, no on image text, no logos.</td></tr>
+        <tr><td>assets/mood-03.png</td><td>mood</td><td>16:9</td><td class="prompt">Close atmospheric scene of a barbell resting on a rubber floor in low warm light, dust motes, deep shadow, bone and ink tones with a faint ember glow, patient and disciplined, grain, no text, no logos.</td></tr>
+        <tr><td>assets/hero-bg-01.png</td><td>hero-bg</td><td>16:9</td><td class="prompt">Minimal dark studio backdrop in ink black with soft tungsten falloff and generous empty negative space on the left for copy, subtle chalk haze, no subject, no text, no logos, calm and premium.</td></tr>
+        <tr><td>assets/hero-bg-02.png</td><td>hero-bg</td><td>16:9</td><td class="prompt">Bone off white textured wall under directional low light with deep shadow gradient and wide calm negative space, faint grain, nothing in frame, safe to lay a headline over, no text, no logos.</td></tr>
+        <tr><td>assets/hero-bg-03.png</td><td>hero-bg</td><td>16:9</td><td class="prompt">Wide moody studio floor and wall corner in ink and slate grey, single warm light pool, large clear area for type, restrained and quiet, no subject, no text, no logos.</td></tr>
+        <tr><td>assets/texture-01.png</td><td>texture</td><td>1:1</td><td class="prompt">Extreme close up of chalk dusted matte steel, warm low light raking across the surface, ink and bone tones, tactile grain, no text, no logos.</td></tr>
+        <tr><td>assets/texture-02.png</td><td>texture</td><td>1:1</td><td class="prompt">Worn rubber gym flooring texture in deep ink black with fine scuffs and matte sheen under warm light, full frame surface, no text, no logos.</td></tr>
+        <tr><td>assets/texture-03.png</td><td>texture</td><td>1:1</td><td class="prompt">Chalk powder scattered on dark wood, soft tungsten light, bone white against ink, intimate and tactile, no text, no logos.</td></tr>
+        <tr><td>assets/lifestyle-01.png</td><td>lifestyle</td><td>4:5</td><td class="prompt">A person chalking their hands in a dim studio seen from the side and slightly behind, warm light, motion implied, ink and bone palette with a small ember detail, documentary and unposed, no face used as a logo, no on image text, no logos.</td></tr>
+        <tr><td>assets/lifestyle-02.png</td><td>lifestyle</td><td>4:5</td><td class="prompt">Hands wrapping a barbell in low warm light, shallow focus, chalk dust, matte steel, calm and deliberate, ink and bone tones with faint ember, no text, no logos.</td></tr>
+        <tr><td>assets/pattern-01.png</td><td>pattern</td><td>1:1</td><td class="prompt">A flat even reference sheet of an abstract rhythmic line motif derived from a metronome beat, thin ink strokes on bone, evenly spaced and repeatable, one ember mark, no text, no logos, design reference style.</td></tr>
+        <tr><td>assets/pattern-02.png</td><td>pattern</td><td>1:1</td><td class="prompt">Flat tileable geometric pattern of stacked horizontal bars suggesting sets and reps, ink on bone with a single ember bar, even lighting, seamless, no text, no logos.</td></tr>
+        <tr><td>assets/icon-style-01.png</td><td>icon-style</td><td>1:1</td><td class="prompt">A style reference frame showing the feel of a minimal line icon language, thin consistent ink strokes on bone, geometric and athletic, a few sample abstract marks only, even flat lighting, no text, no logos, not a finished icon set.</td></tr>
+        <tr><td>assets/icon-style-02.png</td><td>icon-style</td><td>1:1</td><td class="prompt">Reference frame of icon treatment direction, single weight ink line work on bone with one ember accent stroke, calm and precise, sample abstract shapes only, flat even light, no text, no logos.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Cadence brand pack - generated by brand-generator - reuse this folder with any AI.</div>
+</footer>
+
+</body>
+</html>

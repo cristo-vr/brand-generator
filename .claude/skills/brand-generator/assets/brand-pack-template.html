@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<!--
+  Brand Pack template. The /brand-generator skill fills this from brand.json.
+  Replace every {{TOKEN}}. Repeat the blocks marked REPEAT once per array item.
+  Do not hardcode colors or fonts in the body; drive everything from the
+  :root variables so the page IS the brand. No em-dashes anywhere. No CDN
+  scripts. The brand fonts load from Google Fonts with a system fallback so the
+  page still renders offline.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{BRAND_NAME}} brand pack</title>
+
+<!-- FONT LINK: replace with the chosen Google Fonts href, or delete this line
+     if both fonts are system or open-license self-described. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="{{GOOGLE_FONTS_HREF}}" rel="stylesheet">
+
+<style>
+  :root {
+    /* Filled from brand.json color.palette and typography. */
+    --bg: {{BG_LIGHT}};
+    --bg-alt: {{BG_ALT}};
+    --bg-dark: {{BG_DARK}};
+    --text: {{TEXT_ON_LIGHT}};
+    --text-on-dark: {{TEXT_ON_DARK}};
+    --heading: {{HEADING_COLOR}};
+    --accent: {{ACCENT}};
+    --muted: {{MUTED}};
+    --border: {{BORDER}};
+    --font-heading: {{FONT_HEADING_STACK}};
+    --font-body: {{FONT_BODY_STACK}};
+    --font-mono: {{FONT_MONO_STACK}};
+    --maxw: 920px;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+  section { padding: 72px 0; border-bottom: 1px solid var(--border); }
+  h1, h2, h3 { font-family: var(--font-heading); color: var(--heading); line-height: 1.15; }
+  h1 { font-size: clamp(40px, 8vw, 76px); margin: 0 0 12px; }
+  h2 { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 28px; }
+  h3 { font-size: 22px; margin: 0 0 8px; }
+  p { margin: 0 0 16px; }
+  .lead { font-size: 22px; max-width: 60ch; }
+  .kw { display: inline-block; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase;
+        border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; margin: 0 8px 8px 0; }
+
+  /* Cover */
+  .cover { background: var(--bg-dark); color: var(--text-on-dark); border-bottom: none; }
+  .cover h1 { color: var(--text-on-dark); }
+  .cover .tagline { font-size: 20px; color: var(--accent); margin-top: 4px; }
+  .cover .meta { margin-top: 36px; font-family: var(--font-mono); font-size: 13px; color: var(--text-on-dark); opacity: 0.7; }
+
+  /* Color */
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+  .swatch { border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .swatch .chip { height: 96px; }
+  .swatch .info { padding: 12px 14px; font-size: 14px; }
+  .swatch .hex { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+  .swatch .role { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+
+  /* Type specimen */
+  .specimen { margin-bottom: 36px; }
+  .specimen .label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 6px; }
+  .specimen .big { font-family: var(--font-heading); font-size: 44px; line-height: 1.1; }
+  .specimen .body-sample { font-family: var(--font-body); font-size: 17px; max-width: 62ch; }
+  .specimen .why { color: var(--muted); font-size: 15px; }
+
+  /* Voice */
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .cols ul { margin: 0; padding-left: 18px; }
+  .quotes blockquote { font-family: var(--font-heading); font-size: 22px; margin: 0 0 14px; padding-left: 18px; border-left: 3px solid var(--accent); }
+
+  /* Imagery */
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+  .gallery figure { margin: 0; }
+  .gallery img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--border); }
+  .gallery figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; font-family: var(--font-mono); }
+
+  /* AI usage */
+  .ai { background: var(--bg-alt); border-radius: 12px; padding: 28px; }
+  .ai h3 { margin-top: 22px; }
+  .ai ul { margin: 0; padding-left: 18px; }
+  .ai code { font-family: var(--font-mono); font-size: 14px; }
+
+  /* Prompts appendix */
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  td.prompt { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
+
+  footer { padding: 40px 0; color: var(--muted); font-size: 13px; }
+
+  @media (max-width: 680px) { .cols { grid-template-columns: 1fr; } }
+  @media print {
+    body { font-size: 12pt; }
+    section { padding: 28px 0; page-break-inside: avoid; }
+    .cover { background: var(--bg-dark) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .chip, .gallery img { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="wrap">
+    <h1>{{BRAND_NAME}}</h1>
+    <div class="tagline">{{TAGLINE}}</div>
+    <p class="lead" style="color:var(--text-on-dark); margin-top:28px;">{{ESSENCE_ONE_LINE}}</p>
+    <div class="meta">brand pack generated {{GENERATED_AT}} - {{GENERATOR}} - source: {{SOURCE}}</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Essence</h2>
+    <p class="lead">{{ESSENCE_ONE_LINE}}</p>
+    <p style="color:var(--muted); max-width:60ch;">Who it is for: {{AUDIENCE}}</p>
+    <div style="margin-top:20px;">
+      <!-- REPEAT per essence.emotional_keywords -->
+      <span class="kw">{{KEYWORD}}</span>
+      <!-- END REPEAT -->
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Color</h2>
+    <div class="swatches">
+      <!-- REPEAT per color.palette -->
+      <div class="swatch">
+        <div class="chip" style="background:{{HEX}};"></div>
+        <div class="info">
+          <div>{{COLOR_NAME}}</div>
+          <div class="hex">{{HEX}}</div>
+          <div class="role">{{ROLE}}</div>
+          <div style="color:var(--muted); margin-top:6px;">{{USAGE}}</div>
+        </div>
+      </div>
+      <!-- END REPEAT -->
+    </div>
+    <p style="color:var(--muted); margin-top:20px;">{{CONTRAST_NOTES}}</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Typography</h2>
+
+    <div class="specimen">
+      <div class="label">Heading - {{FONT_HEADING_NAME}} ({{FONT_HEADING_SOURCE}})</div>
+      <div class="big">{{BRAND_NAME}}</div>
+      <p class="why">{{FONT_HEADING_WHY}}</p>
+    </div>
+
+    <div class="specimen">
+      <div class="label">Body - {{FONT_BODY_NAME}} ({{FONT_BODY_SOURCE}})</div>
+      <p class="body-sample">The quick brown fox jumps over the lazy dog. 1234567890. This is how the brand reads in running text, at a comfortable size and measure.</p>
+      <p class="why">{{FONT_BODY_WHY}}</p>
+    </div>
+
+    <!-- OPTIONAL: delete this specimen block if typography.mono is null -->
+    <div class="specimen">
+      <div class="label">Mono - {{FONT_MONO_NAME}} ({{FONT_MONO_SOURCE}})</div>
+      <p class="body-sample" style="font-family:var(--font-mono);">brand.json - the machine readable source of truth</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Voice</h2>
+    <p class="lead" style="max-width:none;">Tone: {{VOICE_TONE_INLINE}}</p>
+    <div class="cols" style="margin-top:24px;">
+      <div>
+        <h3>Do</h3>
+        <ul>
+          <!-- REPEAT per voice.do --><li>{{DO_ITEM}}</li><!-- END REPEAT -->
+        </ul>
+      </div>
+      <div>
+        <h3>Do not</h3>
+        <ul>
+          <!-- REPEAT per voice.dont --><li>{{DONT_ITEM}}</li><!-- END REPEAT -->
+        </ul>
+      </div>
+    </div>
+    <div class="quotes" style="margin-top:28px;">
+      <!-- REPEAT per voice.sample_phrases -->
+      <blockquote>{{SAMPLE_PHRASE}}</blockquote>
+      <!-- END REPEAT -->
+    </div>
+  </div>
+</section>
+
+<!-- OPTIONAL: delete this whole section if assets is empty (imagery skipped) -->
+<section>
+  <div class="wrap">
+    <h2>Imagery</h2>
+    <p style="color:var(--muted); max-width:62ch;">{{IMAGERY_DIRECTION}}</p>
+    <div class="gallery" style="margin-top:24px;">
+      <!-- REPEAT per assets -->
+      <figure>
+        <img src="{{ASSET_FILE}}" alt="{{ASSET_TYPE}} brand image">
+        <figcaption>{{ASSET_TYPE}} - {{ASSET_ASPECT}}</figcaption>
+      </figure>
+      <!-- END REPEAT -->
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How any AI should use this pack</h2>
+    <div class="ai">
+      <p>{{AI_SUMMARY}}</p>
+      <h3>Hard rules</h3>
+      <ul><!-- REPEAT per ai_usage.rules --><li>{{RULE}}</li><!-- END REPEAT --></ul>
+      <h3>When designing</h3>
+      <ul><!-- REPEAT per ai_usage.when_designing --><li>{{WHEN_ITEM}}</li><!-- END REPEAT --></ul>
+      <h3>Never</h3>
+      <ul><!-- REPEAT per ai_usage.never --><li>{{NEVER_ITEM}}</li><!-- END REPEAT --></ul>
+      <h3>Example</h3>
+      <p>{{AI_EXAMPLE_REQUEST}}</p>
+      <p style="color:var(--muted); font-size:14px;">The machine-readable version of all of this is in <code>brand.json</code> next to this file. Hand an AI that file, or this folder, and say "use this brand."</p>
+    </div>
+  </div>
+</section>
+
+<!-- OPTIONAL: delete if assets is empty -->
+<section>
+  <div class="wrap">
+    <h2>Image prompts</h2>
+    <table>
+      <thead><tr><th>File</th><th>Type</th><th>Aspect</th><th>Prompt</th></tr></thead>
+      <tbody>
+        <!-- REPEAT per assets -->
+        <tr><td>{{ASSET_FILE}}</td><td>{{ASSET_TYPE}}</td><td>{{ASSET_ASPECT}}</td><td class="prompt">{{ASSET_PROMPT}}</td></tr>
+        <!-- END REPEAT -->
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">{{BRAND_NAME}} brand pack - generated by brand-generator - reuse this folder with any AI.</div>
+</footer>
+
+</body>
+</html>
